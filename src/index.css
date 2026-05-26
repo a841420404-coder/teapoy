@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-cream: #FEF9F0;
+  --color-warm-vanilla: #F5E6D3;
+  --color-warm-sand: #E8D5B7;
+  --color-warm-terracotta: #C17A54;
+  --color-warm-terracotta-hover: #A86540;
+  --color-warm-umber: #5C3D2E;
+  --color-warm-charcoal: #3A2A20;
+  --color-warm-olive: #8B9A6E;
+  --color-warm-rose: #D4A0A0;
+  --color-warm-gold: #C9A96E;
+  --font-display: "Playfair Display", "Noto Serif SC", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-warm-umber);
+  background-color: var(--color-warm-cream);
+}
